@@ -15,5 +15,8 @@ Run locally: `python -m http.server 8787` in this folder, then open http://local
 - [ ] Logo/wordmark: "verra" is currently rendered as text.
 - [ ] Privacy policy before the form collects data.
 
+## Prices page
+`prices.html` shows only offers the owner approved for publication. Each price cell carries `data-until` (last valid day, UAE time) and `data-price`; `assets/site.js` shows the price up to that date, otherwise the cell stays "Request a quote". To renew an offer, change `data-until` (and `data-price`) and push. Market charts are TradingView embeds and update by themselves.
+
 ## Never publish
-Counterparty or supplier names, prices, markups, commissions, LOI/FCO/COA terms, credentials, phone numbers or personal emails, HS codes as authoritative, and isotope/He-3 categories.
+Counterparty or supplier names, supplier/buyer prices, prices other than the approved offers on `prices.html`, markups, commissions, LOI/FCO/COA terms, credentials, phone numbers or personal emails, HS codes as authoritative, and isotope/He-3 categories.
